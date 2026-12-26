@@ -1,0 +1,9 @@
+# made by the build
+build/
+
+# never upload the game
+*.xapk
+*.apk
+*.obb
+*.ipa
+*.zip

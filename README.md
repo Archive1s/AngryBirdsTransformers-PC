@@ -4,6 +4,8 @@ Runs the Android version of **Angry Birds Transformers** as a normal Windows pro
 
 ![A level with an explosion](pictures/level.jpg)
 
+Questions and problems: [our Discord](https://discord.gg/nTnWca7fXk).
+
 > [!NOTE]
 > **Made using AI.** This port was made with **Claude Opus 5.6 (Max, Ultra Code)** in Claude Code: the program and this page.
 
